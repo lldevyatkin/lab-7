@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+
+/* боковое меню */
+
+.sidebar{
+position:fixed;
+top:56px;
+bottom:0;
+width:250px;
+padding:20px;
+background:#f8f9fa;
+}
+
+/* отступы между разделами */
+
+section{
+margin-bottom:120px;
+padding-top:70px;
+}
+
+</style>
+
+</head>
+
+
+<body data-bs-spy="scroll" data-bs-target="#sidebar-nav" data-bs-offset="80" tabindex="0">
+
+<!-- верхнее меню -->
+<nav class="navbar navbar-expand-sm bg-light fixed-top">
+<div class="container-fluid">
+<ul class="navbar-nav">
+<li class="nav-item">
+<a class="nav-link" href="info.html">Об актёре</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="films.html">Фильмы</a>
+</li>
+</ul>
+</div>
+</nav>
+
+
+<!-- добавленный контент -->
+<div class="container" style="margin-top:90px;">
+
+<div class="row">
+
+<!-- блок с информацией -->
+<div class="col-md-6 col-12">
+
+<h2>Данила Валерьевич Козловский</h2>
+
+<p><strong>Дата рождения:</strong> 3 мая 1985</p>
+<p><strong>Полных лет:</strong> 40</p>
+<p><strong>Количество фильмов:</strong> 79 (по данным Кинопоиск на 2026 год)</p>
+
+<p><strong>Жанры фильмов:</strong></p>
+
+<ul>
+<li>Биография — «Довлатов», «Легенда №17»</li>
+<li>Драма — «Тренер», «Экипаж», «Духless 2»</li>
+<li>Комедия — «Статус: Свободен», «Пять невест»</li>
+<li>Мелодрама — «Надвое», «Тигровая сопка»</li>
+<li>Мистика — «Карамора»</li>
+<li>Приключения — «Экипаж», «Пятница»</li>
+<li>Триллер — «Шпион», «Преступление и погода»</li>
+<li>Фантастика — «Мишень»</li>
+<li>Фэнтези — «Карамора»</li>
+</ul>
+
+</div>
+
+<!-- блок с фотографией -->
+<div class="col-md-6 col-12">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Данила_Козловский_2017_%281%29.jpg/330px-Данила_Козловский_2017_%281%29.jpg"
+class="img-fluid rounded"
+alt="Данила Козловский">
+
+</div>
+
+<section id="bestFilmsSection">
+
+<h2 class="mb-4">Лучшие фильмы</h2>
+
+<div class="row">
+
+<!-- 1. Бар «Один звонок» -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/10592371/4a466b66-d8b5-4ce0-9adb-a4f2f9036b4e/300x450" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Бар «Один звонок»</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Карамора -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/get-ott/224348/2a0000019850b92b16246fbe23abe6a20d4c/300x450" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Карамора</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 3. Легенда №17 -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/get-ott/13051577/2a0000019850f51675c50f66ba72bde1fd6a/300x450" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Легенда №17</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 4. Экипаж -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/i?id=c9706cdbfd35e7a2d53762ed740235aa02998dac-10640589-images-thumbs&n=13" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Экипаж</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 5. Духless -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/i?id=e464b4d7bc16d64c9361d1c6449d40c85ad309b0-8498118-images-thumbs&n=13" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Духless</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 6. Духless 2 -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/i?id=b39621905f8c27d300c08bb80a2aad65b00bbed3-9151051-images-thumbs&n=13" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Духless 2</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 7. Викинг -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/i?id=0b664b23d2d0bd9386815d675ef1f667f405b2b8-12447868-images-thumbs&n=13" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Викинг</h5>
+    </div>
+  </div>
+</div>
+
+<!-- 8. Тренер -->
+<div class="col-lg-3 col-md-6 col-sm-12 mb-4 d-flex justify-content-center">
+  <div class="card" style="width: 16rem;">
+    <img src="https://avatars.mds.yandex.net/i?id=49eea30a80587867298eea001ad515f4bdc6f44b-5451037-images-thumbs&n=13" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title text-center">Тренер</h5>
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+</section>
+
+<section id="extraInfoSection" class="my-5">
+  <h2 class="mb-4">Дополнительная информация</h2>
+
+  <div class="row">
+
+    <!-- Фотография актёра, которая пропадает при изм. ш.экрана -->
+    <div class="col-lg-4 d-none d-lg-block">
+      <img src="https://avatars.mds.yandex.net/get-entity_search/9706867/1244237564/S600xU_2x"
+           class="img-fluid rounded"
+           alt="Данила Козловский">
+    </div>
+
+    <!-- иинтересные факты -->
+    <div class="col-lg-8 col-md-12">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Кратко о Даниле Козловском</h5>
+          <p>Данила Валерьевич Козловский — российский актёр театра, кино и телевидения, кинорежиссёр, сценарист и продюсер. Двукратный лауреат кинопремий «Золотой орёл» и «Ника», а также театральной премии «Золотая маска». Заслуженный артист Российской Федерации.</p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h6 class="card-subtitle mb-2 text-muted">Факт 1</h6>
+          <p>В детстве актёр не отличался примерным поведением. Вместе с братьями — старшим Егором и младшим Иваном — он был не прочь пошалить, что иногда граничило с хулиганством.</p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h6 class="card-subtitle mb-2 text-muted">Факт 2</h6>
+          <p>В 1996 году мама отдала Данилу вместе с братьями на учёбу в Санкт-Петербургский морской кадетский корпус. Данила справился с обучением с отличием.</p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h6 class="card-subtitle mb-2 text-muted">Факт 3</h6>
+          <p>Карьере военного Козловский предпочёл актёрскую профессию. Благодаря маме, подготовившей его к вступительным экзаменам, он поступил в Санкт-Петербургскую академию театрального искусства на актёрско-режиссёрский курс под руководством Льва Додина.</p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h6 class="card-subtitle mb-2 text-muted">Факт 4</h6>
+          <p>Данила умеет играть на саксофоне и альте. На первый гонорар купил себе саксофон.</p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <h6 class="card-subtitle mb-2 text-muted">Факт 5</h6>
+          <p>Он всегда мечтал научиться танцевать. В лицее его желание никто не поддерживал, но надежда осталась.</p>
+        </div>
+      </div>
+
+    
+    </div>
+
+  </div>
+
+  <section id="filmography" class="my-5">
+  <h2 class="mb-4">Фильмография Данилы Козловского</h2>
+
+  <div class="container">
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">1999</div>
+      <div class="col-md-10 col-8">Простые истины (телесериал) — хулиган-шестиклассник</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2003</div>
+      <div class="col-md-10 col-8">
+        Я всё решу сама<br>
+        Гарпастум — Андрей
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2008</div>
+      <div class="col-md-10 col-8">Мы из будущего — Сергей Филатов (Борман)</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2009</div>
+      <div class="col-md-10 col-8">Покушение — Романов/Брагин</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2011</div>
+      <div class="col-md-10 col-8">
+        Шхера-18 — Андрей Егоров<br>
+        Распутин (Raspoutine) — великий князь Дмитрий<br>
+        Духless — Максим<br>
+        Пять невест — Алексей Каверин
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2012</div>
+      <div class="col-md-10 col-8">
+        Шпион — Егор Дорин<br>
+        Легенда №17 — Валерий Харламов
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2013</div>
+      <div class="col-md-10 col-8">Викинги (Vikings) — Вещий Олег</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2014</div>
+      <div class="col-md-10 col-8">Академия вампиров (Vampire Academy) — Дмитрий Беликов</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2015</div>
+      <div class="col-md-10 col-8">
+        Экипаж — Алексей Гущин<br>
+        Духless 2 — Макс Андреев<br>
+        Пятница — Бондарь
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2016</div>
+      <div class="col-md-10 col-8">
+        Викинг — Владимир<br>
+        Статус: Свободен — Никита Колесников
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2017</div>
+      <div class="col-md-10 col-8">
+        Матильда — Воронцов<br>
+        На районе — Андрей Кисин
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2018</div>
+      <div class="col-md-10 col-8">
+        Тренер — Юрий Столешников<br>
+        Довлатов — Давид<br>
+        МакМафия (McMafia) — Григорий Мишин
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2019</div>
+      <div class="col-md-10 col-8">Вторжение — Артём</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2020</div>
+      <div class="col-md-10 col-8">Чернобыль — Алексей Карпушин</div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2022</div>
+      <div class="col-md-10 col-8">
+        Надвое — Константин<br>
+        13 клиническая — Балбес
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-2 col-4 fw-bold">2026</div>
+      <div class="col-md-10 col-8">
+        Уволить Жору<br>
+        Шум времени<br>
+        НиктоКакТы
+      </div>
+    </div>
+
+  </div>
+</section>
+</section>
+
+</body>
+</html>
